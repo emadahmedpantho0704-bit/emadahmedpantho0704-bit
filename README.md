@@ -3,7 +3,7 @@
 <table>
   <tr>
     <td width="30%" align="center" valign="middle">
-      <img src="./ce.png" width="200" alt="Emad Ahmed" />
+      <img src="./ce.png" width="200" height="200" alt="Emad Ahmed" />
     </td>
     <td width="70%" valign="middle">
       <h3>Lecturer, Department of Civil Engineering</h3>
