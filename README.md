@@ -1,11 +1,9 @@
-# Emad Ahmed 
-
 <h1>Emad Ahmed</h1>
 
 <table>
   <tr>
     <td width="30%" align="center" valign="middle">
-      <img src="ce.png" width="200" alt="Emad Ahmed" />
+      <img src="./ce.png" width="200" alt="Emad Ahmed" />
     </td>
     <td width="70%" valign="middle">
       <h3>Lecturer, Department of Civil Engineering</h3>
@@ -16,7 +14,6 @@
     </td>
   </tr>
 </table>
-
 
 ## Research Interests
 
@@ -109,3 +106,5 @@
 - **Email:** [emadahmedpantho0704@gmail.com](mailto:emadahmedpantho0704@gmail.com)
 - **LinkedIn:** [linkedin.com/in/emad-ahmed0704](https://www.linkedin.com/in/emad-ahmed0704)
 - **ResearchGate:** [ResearchGate profile](https://www.researchgate.net/profile/Emad-Ahmed-40)
+
+---
